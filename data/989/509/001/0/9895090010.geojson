@@ -9,6 +9,18 @@
     "geom:bbox":"28.67317,-10.54862,28.67317,-10.54862",
     "geom:latitude":-10.54862,
     "geom:longitude":28.67317,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Chisoma",
+    "gn:country_code":"ZM",
+    "gn:dem":994,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626409,
+    "gn:latitude":-10.54862,
+    "gn:longitude":28.67317,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Chisoma",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626409: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626409"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090010,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chisoma",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

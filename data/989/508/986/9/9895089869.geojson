@@ -9,6 +9,18 @@
     "geom:bbox":"28.97349,-10.66449,28.97349,-10.66449",
     "geom:latitude":-10.66449,
     "geom:longitude":28.97349,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Sondashi",
+    "gn:country_code":"ZM",
+    "gn:dem":1174,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13604496,
+    "gn:latitude":-10.66449,
+    "gn:longitude":28.97349,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Sondashi",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782403 (Mansa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13604496: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13604496"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089869,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Sondashi",
     "wof:parent_id":1108782403,
     "wof:placetype":"locality",

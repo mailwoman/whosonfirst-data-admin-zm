@@ -9,6 +9,18 @@
     "geom:bbox":"28.69748,-10.50314,28.69748,-10.50314",
     "geom:latitude":-10.50314,
     "geom:longitude":28.69748,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Besa Friday",
+    "gn:country_code":"ZM",
+    "gn:dem":1017,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626445,
+    "gn:latitude":-10.50314,
+    "gn:longitude":28.69748,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Besa Friday",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626445: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626445"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090042,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Besa Friday",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

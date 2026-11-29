@@ -9,6 +9,18 @@
     "geom:bbox":"28.67741,-10.57839,28.67741,-10.57839",
     "geom:latitude":-10.57839,
     "geom:longitude":28.67741,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Kafwanda",
+    "gn:country_code":"ZM",
+    "gn:dem":962,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626402,
+    "gn:latitude":-10.57839,
+    "gn:longitude":28.67741,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Kafwanda",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626402: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626402"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090003,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Kafwanda",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

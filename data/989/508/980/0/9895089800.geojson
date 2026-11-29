@@ -9,7 +9,19 @@
     "geom:bbox":"25.00653,-13.13701,25.00653,-13.13701",
     "geom:latitude":-13.13701,
     "geom:longitude":25.00653,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Mufumbwe",
+    "gn:country_code":"ZM",
+    "gn:dem":1180,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132730,
+    "gn:latitude":-13.13701,
+    "gn:longitude":25.00653,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Mufumbwe",
     "gn:population":25667,
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782447 (Mufumbwe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132730: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132730"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895089800,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Mufumbwe",
     "wof:parent_id":1108782447,
     "wof:placetype":"locality",

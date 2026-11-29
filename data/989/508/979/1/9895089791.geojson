@@ -9,7 +9,19 @@
     "geom:bbox":"28.16456,-15.49236,28.16456,-15.49236",
     "geom:latitude":-15.49236,
     "geom:longitude":28.16456,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Chilongolo",
+    "gn:country_code":"ZM",
+    "gn:dem":1236,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132721,
+    "gn:latitude":-15.49236,
+    "gn:longitude":28.16456,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Chilongolo",
     "gn:population":13662,
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782417 (Kafue), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132721: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132721"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895089791,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chilongolo",
     "wof:parent_id":1108782417,
     "wof:placetype":"locality",

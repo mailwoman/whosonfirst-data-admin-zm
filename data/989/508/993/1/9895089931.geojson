@@ -9,6 +9,18 @@
     "geom:bbox":"28.80006,-10.82831,28.80006,-10.82831",
     "geom:latitude":-10.82831,
     "geom:longitude":28.80006,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Chafumapo",
+    "gn:country_code":"ZM",
+    "gn:dem":1225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13623994,
+    "gn:latitude":-10.82831,
+    "gn:longitude":28.80006,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Chafumapo",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782403 (Mansa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13623994: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13623994"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089931,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chafumapo",
     "wof:parent_id":1108782403,
     "wof:placetype":"locality",

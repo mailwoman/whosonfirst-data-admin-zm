@@ -9,6 +9,18 @@
     "geom:bbox":"28.81703,-10.77648,28.81703,-10.77648",
     "geom:latitude":-10.77648,
     "geom:longitude":28.81703,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Chungupengu",
+    "gn:country_code":"ZM",
+    "gn:dem":1224,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13624054,
+    "gn:latitude":-10.77648,
+    "gn:longitude":28.81703,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Chungupengu",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782403 (Mansa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13624054: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13624054"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089980,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chungupengu",
     "wof:parent_id":1108782403,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"25.8881,-17.86877,25.8881,-17.86877",
     "geom:latitude":-17.86877,
     "geom:longitude":25.8881,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Mulala",
+    "gn:country_code":"ZM",
+    "gn:dem":825,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13592054,
+    "gn:latitude":-17.86877,
+    "gn:longitude":25.8881,
+    "gn:modification_date":"2026-03-11",
+    "gn:name":"Mulala",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782485 (Livingstone), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13592054: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13592054"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089807,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Mulala",
     "wof:parent_id":1108782485,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"28.69615,-10.50955,28.69615,-10.50955",
     "geom:latitude":-10.50955,
     "geom:longitude":28.69615,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Sunset",
+    "gn:country_code":"ZM",
+    "gn:dem":1063,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626406,
+    "gn:latitude":-10.50955,
+    "gn:longitude":28.69615,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Sunset",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626406: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626406"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090007,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Sunset",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

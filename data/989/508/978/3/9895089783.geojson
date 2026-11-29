@@ -9,7 +9,19 @@
     "geom:bbox":"29.16142,-8.66043,29.16142,-8.66043",
     "geom:latitude":-8.66043,
     "geom:longitude":29.16142,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Chiengi",
+    "gn:country_code":"ZM",
+    "gn:dem":993,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":177748,
+    "gn:latitude":-8.66043,
+    "gn:longitude":29.16142,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Chiengi",
     "gn:population":15165,
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782399 (Chiengi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 177748: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/177748"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895089783,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chiengi",
     "wof:parent_id":1108782399,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"28.37416,-15.35454,28.37416,-15.35454",
     "geom:latitude":-15.35454,
     "geom:longitude":28.37416,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Madido",
+    "gn:country_code":"ZM",
+    "gn:dem":1229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132727,
+    "gn:latitude":-15.35454,
+    "gn:longitude":28.37416,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Madido",
     "gn:population":80782,
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782415 (Chongwe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132727: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132727"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895089797,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Madido",
     "wof:parent_id":1108782415,
     "wof:placetype":"locality",

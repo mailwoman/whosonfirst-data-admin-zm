@@ -9,6 +9,18 @@
     "geom:bbox":"28.79639,-10.52804,28.79639,-10.52804",
     "geom:latitude":-10.52804,
     "geom:longitude":28.79639,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Chitondo",
+    "gn:country_code":"ZM",
+    "gn:dem":1139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13604439,
+    "gn:latitude":-10.52804,
+    "gn:longitude":28.79639,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Chitondo",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13604439: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13604439"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089824,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chitondo",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

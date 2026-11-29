@@ -9,6 +9,19 @@
     "geom:bbox":"28.61731,-10.74287,28.61731,-10.74287",
     "geom:latitude":-10.74287,
     "geom:longitude":28.61731,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Mbonshi",
+    "gn:country_code":"ZM",
+    "gn:dem":1023,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626451,
+    "gn:latitude":-10.74287,
+    "gn:longitude":28.61731,
+    "gn:modification_date":"2026-05-14",
+    "gn:name":"Mbonshi",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626451: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626451"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895090048,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Mbonshi",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

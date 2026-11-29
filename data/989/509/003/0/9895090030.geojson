@@ -9,6 +9,19 @@
     "geom:bbox":"28.62885,-10.72513,28.62885,-10.72513",
     "geom:latitude":-10.72513,
     "geom:longitude":28.62885,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Tangwa",
+    "gn:country_code":"ZM",
+    "gn:dem":1021,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626433,
+    "gn:latitude":-10.72513,
+    "gn:longitude":28.62885,
+    "gn:modification_date":"2026-05-14",
+    "gn:name":"Tangwa",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626433: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626433"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895090030,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Tangwa",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

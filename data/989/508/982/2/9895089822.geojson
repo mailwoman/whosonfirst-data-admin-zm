@@ -9,6 +9,18 @@
     "geom:bbox":"28.90476,-10.67235,28.90476,-10.67235",
     "geom:latitude":-10.67235,
     "geom:longitude":28.90476,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Kantala",
+    "gn:country_code":"ZM",
+    "gn:dem":1187,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13604434,
+    "gn:latitude":-10.67235,
+    "gn:longitude":28.90476,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Kantala",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13604434: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13604434"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089822,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Kantala",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

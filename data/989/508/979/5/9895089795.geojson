@@ -9,7 +9,19 @@
     "geom:bbox":"28.26868,-15.31737,28.26868,-15.31737",
     "geom:latitude":-15.31737,
     "geom:longitude":28.26868,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Chunga",
+    "gn:country_code":"ZM",
+    "gn:dem":1197,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132725,
+    "gn:latitude":-15.31737,
+    "gn:longitude":28.26868,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Chunga",
     "gn:population":115539,
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782349 (Chibombo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132725: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132725"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895089795,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chunga",
     "wof:parent_id":1108782349,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"28.40813,-13.25991,28.40813,-13.25991",
     "geom:latitude":-13.25991,
     "geom:longitude":28.40813,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Masaiti",
+    "gn:country_code":"ZM",
+    "gn:dem":1189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":907587,
+    "gn:latitude":-13.25991,
+    "gn:longitude":28.40813,
+    "gn:modification_date":"2019-02-21",
+    "gn:name":"Masaiti",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782377 (Masaiti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 907587: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/907587"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089784,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Masaiti",
     "wof:parent_id":1108782377,
     "wof:placetype":"locality",
