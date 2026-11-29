@@ -9,6 +9,18 @@
     "geom:bbox":"28.80383,-10.82208,28.80383,-10.82208",
     "geom:latitude":-10.82208,
     "geom:longitude":28.80383,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Chipola",
+    "gn:country_code":"ZM",
+    "gn:dem":1256,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13623999,
+    "gn:latitude":-10.82208,
+    "gn:longitude":28.80383,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Chipola",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782403 (Mansa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13623999: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13623999"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089935,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chipola",
     "wof:parent_id":1108782403,
     "wof:placetype":"locality",

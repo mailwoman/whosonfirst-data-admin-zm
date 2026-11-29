@@ -9,6 +9,18 @@
     "geom:bbox":"28.81023,-10.94084,28.81023,-10.94084",
     "geom:latitude":-10.94084,
     "geom:longitude":28.81023,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Shipeshe",
+    "gn:country_code":"ZM",
+    "gn:dem":1242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13624051,
+    "gn:latitude":-10.94084,
+    "gn:longitude":28.81023,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Shipeshe",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782403 (Mansa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13624051: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13624051"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089977,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Shipeshe",
     "wof:parent_id":1108782403,
     "wof:placetype":"locality",

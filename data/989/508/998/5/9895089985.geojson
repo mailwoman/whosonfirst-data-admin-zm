@@ -9,6 +9,18 @@
     "geom:bbox":"28.82833,-10.93251,28.82833,-10.93251",
     "geom:latitude":-10.93251,
     "geom:longitude":28.82833,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Lumbeta",
+    "gn:country_code":"ZM",
+    "gn:dem":1293,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13624060,
+    "gn:latitude":-10.93251,
+    "gn:longitude":28.82833,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Lumbeta",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782403 (Mansa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13624060: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13624060"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089985,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Lumbeta",
     "wof:parent_id":1108782403,
     "wof:placetype":"locality",

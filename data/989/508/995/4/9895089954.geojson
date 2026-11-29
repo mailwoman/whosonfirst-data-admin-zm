@@ -9,6 +9,18 @@
     "geom:bbox":"28.94323,-10.98089,28.94323,-10.98089",
     "geom:latitude":-10.98089,
     "geom:longitude":28.94323,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Kantumbili",
+    "gn:country_code":"ZM",
+    "gn:dem":1315,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13624024,
+    "gn:latitude":-10.98089,
+    "gn:longitude":28.94323,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Kantumbili",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782403 (Mansa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13624024: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13624024"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089954,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Kantumbili",
     "wof:parent_id":1108782403,
     "wof:placetype":"locality",

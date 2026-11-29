@@ -9,6 +9,18 @@
     "geom:bbox":"28.97142,-10.60981,28.97142,-10.60981",
     "geom:latitude":-10.60981,
     "geom:longitude":28.97142,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Mukwikwi",
+    "gn:country_code":"ZM",
+    "gn:dem":1206,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13604473,
+    "gn:latitude":-10.60981,
+    "gn:longitude":28.97142,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Mukwikwi",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13604473: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13604473"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089853,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Mukwikwi",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

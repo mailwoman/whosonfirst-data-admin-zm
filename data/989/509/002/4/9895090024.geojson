@@ -9,6 +9,18 @@
     "geom:bbox":"28.72203,-10.53374,28.72203,-10.53374",
     "geom:latitude":-10.53374,
     "geom:longitude":28.72203,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Lukolongo",
+    "gn:country_code":"ZM",
+    "gn:dem":1086,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626426,
+    "gn:latitude":-10.53374,
+    "gn:longitude":28.72203,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Lukolongo",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626426: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626426"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090024,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Lukolongo",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

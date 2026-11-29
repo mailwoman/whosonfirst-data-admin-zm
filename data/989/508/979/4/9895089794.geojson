@@ -9,7 +9,19 @@
     "geom:bbox":"28.35099,-15.48211,28.35099,-15.48211",
     "geom:latitude":-15.48211,
     "geom:longitude":28.35099,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Chisankane",
+    "gn:country_code":"ZM",
+    "gn:dem":1286,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132724,
+    "gn:latitude":-15.48211,
+    "gn:longitude":28.35099,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Chisankane",
     "gn:population":41014,
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782421 (Lusaka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132724: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132724"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895089794,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chisankane",
     "wof:parent_id":1108782421,
     "wof:placetype":"locality",

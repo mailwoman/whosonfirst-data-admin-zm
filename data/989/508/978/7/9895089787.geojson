@@ -9,6 +9,18 @@
     "geom:bbox":"32.85,-13.95,32.85,-13.95",
     "geom:latitude":-13.95,
     "geom:longitude":32.85,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Chadiza",
+    "gn:country_code":"ZM",
+    "gn:dem":923,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":921029,
+    "gn:latitude":-13.95,
+    "gn:longitude":32.85,
+    "gn:modification_date":"1994-01-08",
+    "gn:name":"Chadiza",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782385 (Chadiza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 921029: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/921029"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089787,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chadiza",
     "wof:parent_id":1108782385,
     "wof:placetype":"locality",

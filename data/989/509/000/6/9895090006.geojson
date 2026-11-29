@@ -9,6 +9,18 @@
     "geom:bbox":"28.74211,-10.50327,28.74211,-10.50327",
     "geom:latitude":-10.50327,
     "geom:longitude":28.74211,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Lopi",
+    "gn:country_code":"ZM",
+    "gn:dem":1074,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13626405,
+    "gn:latitude":-10.50327,
+    "gn:longitude":28.74211,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Lopi",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782409 (Mwense), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13626405: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13626405"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090006,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Lopi",
     "wof:parent_id":1108782409,
     "wof:placetype":"locality",

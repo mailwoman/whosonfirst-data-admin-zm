@@ -9,6 +9,18 @@
     "geom:bbox":"29.74868,-8.38973,29.74868,-8.38973",
     "geom:latitude":-8.38973,
     "geom:longitude":29.74868,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Kitetema",
+    "gn:country_code":"ZM",
+    "gn:dem":952,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12511081,
+    "gn:latitude":-8.38973,
+    "gn:longitude":29.74868,
+    "gn:modification_date":"2023-03-22",
+    "gn:name":"Kitetema",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782457 (Kaputa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12511081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12511081"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089789,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Kitetema",
     "wof:parent_id":1108782457,
     "wof:placetype":"locality",

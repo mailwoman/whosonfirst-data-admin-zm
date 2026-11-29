@@ -9,7 +9,19 @@
     "geom:bbox":"32.08333,-14.05,32.08333,-14.05",
     "geom:latitude":-14.05,
     "geom:longitude":32.08333,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Katete",
+    "gn:country_code":"ZM",
+    "gn:dem":1529,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":912072,
+    "gn:latitude":-14.05,
+    "gn:longitude":32.08333,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Katete",
     "gn:population":45402,
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782389 (Katete), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 912072: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/912072"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895089785,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Katete",
     "wof:parent_id":1108782389,
     "wof:placetype":"locality",

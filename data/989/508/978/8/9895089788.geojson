@@ -9,6 +9,18 @@
     "geom:bbox":"27.68386,-12.8549,27.68386,-12.8549",
     "geom:latitude":-12.8549,
     "geom:longitude":27.68386,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Chati",
+    "gn:country_code":"ZM",
+    "gn:dem":1262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450707,
+    "gn:latitude":-12.8549,
+    "gn:longitude":27.68386,
+    "gn:modification_date":"2022-03-14",
+    "gn:name":"Chati",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782375 (Lufwanyama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450707: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450707"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089788,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chati",
     "wof:parent_id":1108782375,
     "wof:placetype":"locality",

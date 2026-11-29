@@ -9,6 +9,18 @@
     "geom:bbox":"28.80165,-10.9339,28.80165,-10.9339",
     "geom:latitude":-10.9339,
     "geom:longitude":28.80165,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Chiputa",
+    "gn:country_code":"ZM",
+    "gn:dem":1276,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13624064,
+    "gn:latitude":-10.9339,
+    "gn:longitude":28.80165,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Chiputa",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782403 (Mansa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13624064: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13624064"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089989,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chiputa",
     "wof:parent_id":1108782403,
     "wof:placetype":"locality",

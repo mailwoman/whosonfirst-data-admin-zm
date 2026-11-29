@@ -9,6 +9,18 @@
     "geom:bbox":"24.05514,-15.04049,24.05514,-15.04049",
     "geom:latitude":-15.04049,
     "geom:longitude":24.05514,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Lububa",
+    "gn:country_code":"ZM",
+    "gn:dem":1085,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13589604,
+    "gn:latitude":-15.04049,
+    "gn:longitude":24.05514,
+    "gn:modification_date":"2026-02-27",
+    "gn:name":"Lububa",
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782499 (Kaoma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13589604: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13589604"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895089806,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Lububa",
     "wof:parent_id":1108782499,
     "wof:placetype":"locality",

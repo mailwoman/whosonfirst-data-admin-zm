@@ -9,7 +9,19 @@
     "geom:bbox":"28.70085,-15.38546,28.70085,-15.38546",
     "geom:latitude":-15.38546,
     "geom:longitude":28.70085,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Chalimbana",
+    "gn:country_code":"ZM",
+    "gn:dem":1076,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132720,
+    "gn:latitude":-15.38546,
+    "gn:longitude":28.70085,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Chalimbana",
     "gn:population":10196,
+    "gn:timezone":"Africa/Lusaka",
     "iso:country":"ZM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108782415 (Chongwe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132720: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132720"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895089790,
-    "wof:lastmodified":1795735051,
+    "wof:lastmodified":1795933286,
     "wof:name":"Chalimbana",
     "wof:parent_id":1108782415,
     "wof:placetype":"locality",
